@@ -39,6 +39,16 @@ Make sure to adjust the disassembly extension to `.s` when using the "-save-temp
 
 Now, when all is done, simply select `F1 > Disassembly Explorer: Show`. Disassembly will be opened on the right side of your source.
 
+
+## Exaple pconfigurations for generation of assembly (.s) files for the extension
+
+- [C++ CLang Ninja Template](https://github.com/default-writer/cpp-clang-ninja-template)
+
+  Features:
+    1. Ninja rules for generation of the `.s` files
+    2. Ninja rules for cleanup all of the `md5` tags from the `.s` files
+    4. Ninja rules for compilation with `clang++` for both C++ and source C files simultaneously
+
 ## TODO
 
 - [ ] Provide links for lines like `ja 24a7 <rasterize+0x7d7>`
