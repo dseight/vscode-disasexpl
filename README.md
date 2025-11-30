@@ -40,7 +40,7 @@ Make sure to adjust the disassembly extension to `.s` when using the "-save-temp
 Now, when all is done, simply select `F1 > Disassembly Explorer: Show`. Disassembly will be opened on the right side of your source.
 
 
-## Exaple pconfigurations for generation of assembly (.s) files for the extension
+## Exaple configurations for generation of assembly (.s) files for the extension
 
 - [C++ CLang Ninja Template](https://github.com/default-writer/cpp-clang-ninja-template)
 
